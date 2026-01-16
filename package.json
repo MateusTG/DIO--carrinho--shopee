@@ -1,0 +1,13 @@
+{
+  "name": "dio-carrinho-shopee",
+  "version": "1.0.0",
+  "description": "Sistema de carrinho de compras inspirado na Shopee - Node.js",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "mtgonzaga",
+  "license": "ISC"
+}
